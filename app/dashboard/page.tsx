@@ -98,9 +98,9 @@ export default function DashboardPage() {
 
   const environment = results.environmentSnapshot;
 
-  console.log("Dashboard results:", results);
-  console.log("Environment snapshot:", environment);
-  console.log("Environment type:", typeof environment);
+  // console.log("Dashboard results:", results);
+  // console.log("Environment snapshot:", environment);
+  // console.log("Environment type:", typeof environment);
 
   return (
     <main className="min-h-screen bg-slate-100 text-slate-900 dark:bg-[#080d18] dark:text-slate-100">

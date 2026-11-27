@@ -18,28 +18,12 @@ export default function LoginForm() {
     setIsLoading(true);
 
     try {
-      // TODO:
-      // Connect your authentication API here.
-      //
-      // Example:
-      //
-      // const response = await fetch("/api/auth/login", {
-      //   method: "POST",
-      //   headers: {
-      //     "Content-Type": "application/json",
-      //   },
-      //   body: JSON.stringify({
-      //     username,
-      //     password,
-      //   }),
-      // });
-
       await new Promise((resolve) => setTimeout(resolve, 1000));
 
-      console.log({
-        username,
-        password,
-      });
+      // console.log({
+      //   username,
+      //   password,
+      // });
     } finally {
       setIsLoading(false);
     }
@@ -163,7 +147,7 @@ export default function LoginForm() {
                 hover:text-white
               "
               onClick={() => {
-                console.log("Forgot password");
+                // console.log("Forgot password");
               }}
             >
               Forgot password?

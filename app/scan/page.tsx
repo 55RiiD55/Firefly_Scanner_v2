@@ -60,7 +60,7 @@ export default function ScanPage() {
             return;
           }
 
-          console.log("[Scanner] Environment snapshot collected:", weatherData);
+          // console.log("[Scanner] Environment snapshot collected:", weatherData);
         })
         .catch((error) => {
           console.error("[Scanner] Weather collection error:", error);
