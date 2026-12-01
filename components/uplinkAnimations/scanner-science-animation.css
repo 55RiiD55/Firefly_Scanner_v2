@@ -250,3 +250,36 @@
     scroll-behavior: auto !important;
   }
 }
+.gamma-wave {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 18 9;
+  animation: gamma-wave-flow 1.1s linear infinite;
+}
+.gamma-wave-core {
+  filter: drop-shadow(0 0 5px #e879f9);
+}
+.gamma-wave-glow {
+  filter: blur(4px);
+  animation:
+    gamma-wave-flow 1.1s linear infinite,
+    gamma-wave-pulse 1.5s ease-in-out infinite alternate;
+}
+.gamma-wave-highlight {
+  animation: gamma-wave-flow 1.1s linear infinite;
+}
+.gamma-emission {
+  transform-origin: 410px 245px;
+  filter: drop-shadow(0 0 10px #d946ef);
+}
+@keyframes gamma-wave-flow {
+  to {
+    stroke-dashoffset: -54;
+  }
+}
+@keyframes gamma-wave-pulse {
+  to {
+    opacity: 0.55;
+    filter: blur(7px);
+  }
+}

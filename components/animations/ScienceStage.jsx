@@ -334,13 +334,31 @@ function DecayVisual({ kind, phase }) {
       )}
       {kind === "gamma" && (
         <>
-          <path
-            d="M430 245 q20 -45 40 0 t40 0 t40 0 t40 0"
-            fill="none"
-            stroke="#e879f9"
-            strokeWidth="5"
-            className="photon-path"
-          />
+          <g className="gamma-emission">
+            <path
+              d="M410 245 q18 -42 36 0 t36 0 t36 0 t36 0 t36 0 t36 0"
+              fill="none"
+              stroke="#d946ef"
+              strokeWidth="3"
+              className="gamma-wave gamma-wave-core"
+            />
+            <path
+              d="M410 245 q18 -42 36 0 t36 0 t36 0 t36 0 t36 0 t36 0"
+              fill="none"
+              stroke="#c026d3"
+              strokeWidth="8"
+              opacity=".3"
+              className="gamma-wave gamma-wave-glow"
+            />
+            <path
+              d="M410 245 q18 -42 36 0 t36 0 t36 0 t36 0 t36 0 t36 0"
+              fill="none"
+              stroke="#f0abfc"
+              strokeWidth="2"
+              opacity=".9"
+              className="gamma-wave gamma-wave-highlight"
+            />
+          </g>
           <text x="560" y="300" textAnchor="middle" className="svg-label">
             Gamma photon
           </text>
